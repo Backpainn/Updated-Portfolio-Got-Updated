@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aceker — Web Designer & Developer</title>
+    <meta name="description"
+        content="Portfolio of Aceker — a web designer and developer crafting visually stunning, user-friendly websites.">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <header>
+        <nav class="navbar" id="navbar">
+            <div class="navdiv">
+                <div class="Logo">
+                    <a href="#">Ace<span>ker</span></a>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Arts</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="nav-overlay" id="navOverlay"></div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-image reveal">
+            <img src="hehe.jpeg" alt="Aceker — Web Designer & Developer">
+        </div>
+        <div class="hero-content reveal">
+            <span class="hero-label">Web Designer & Developer</span>
+            <h1 class="hero-title" id="about">Hi, I'm Aceker</h1>
+            <p class="hero-description">
+                I specialize in creating visually stunning, user-friendly, and responsive websites.
+                With a passion for clean design and seamless functionality, I craft digital experiences
+                that leave a lasting impact. From front-end aesthetics to intuitive user interfaces,
+                I bring ideas to life with code and creativity.
+            </p>
+            <a href="#gallery" class="cta-button">
+                View My Work
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section class="section" id="gallery">
+        <div class="section-header reveal">
+            <span class="section-label">Portfolio</span>
+            <h2 class="section-title">Arts & Illustrations</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="Kakashi.png" alt="Kakashi illustration">
+            </div>
+            <div class="gallery-item">
+                <img src="Killua.png" alt="Killua illustration">
+            </div>
+            <div class="gallery-item">
+                <img src="frieren.png" alt="Frieren illustration">
+            </div>
+            <div class="gallery-item">
+                <img src="luffy.png" alt="Luffy illustration">
+            </div>
+            <div class="gallery-item">
+                <img src="Makima.png" alt="Makima illustration">
+            </div>
+            <div class="gallery-item">
+                <img src="eye.png" alt="Eye illustration">
+            </div>
+            <div class="gallery-item">
+                <img src="Sukuna.png" alt="Sukuna illustration">
+            </div>
+            <div class="gallery-item">
+                <img src="sketch.jpg" alt="Sketch artwork">
+            </div>
+            <div class="gallery-item">
+                <img src="Giyu.png" alt="Giyu illustration">
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+        <img src="" alt="Enlarged artwork">
+    </div>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section" id="education">
+        <div class="section-header reveal">
+            <span class="section-label">Background</span>
+            <h2 class="section-title">Education</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-item-header">
+                    <img src="ccs.jpg" alt="Crescent City School logo">
+                    <div class="timeline-item-info">
+                        <div class="school-name">Crescent City School</div>
+                        <div class="degree">Currently Pursuing Secondary Level Education</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-item-header">
+                    <img src="jebs.png" alt="Jyoti English Boarding School logo">
+                    <div class="timeline-item-info">
+                        <div class="school-name">Jyoti English Boarding School</div>
+                        <div class="degree">SEE Examination</div>
+                    </div>
+                </div>
+                <div class="details">GPA: 3.82</div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-item-header">
+                    <img src="jebs.png" alt="Jyoti English Boarding School logo">
+                    <div class="timeline-item-info">
+                        <div class="school-name">Jyoti English Boarding School</div>
+                        <div class="degree">BLE Examination</div>
+                    </div>
+                </div>
+                <div class="details">GPA: 3.87</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="contact">
+        <div class="footer-label">Get In Touch</div>
+        <h2 class="footer-title">Let's Work Together</h2>
+        <div class="social-links">
+            <a href="https://www.facebook.com/ShatsXMadara" target="_blank" aria-label="Facebook">
+                <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+            <a href="https://www.facebook.com/aceker.dg" target="_blank" aria-label="Instagram">
+                <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+            <a href="https://www.github.com/backpainn" target="_blank" aria-label="GitHub">
+                <ion-icon name="logo-github"></ion-icon>
+            </a>
+            <a href="https://www.twitch.com/backpainn" target="_blank" aria-label="Twitch">
+                <ion-icon name="logo-twitch"></ion-icon>
+            </a>
+            <a href="https://www.youtube.com/backpainn" target="_blank" aria-label="YouTube">
+                <ion-icon name="logo-youtube"></ion-icon>
+            </a>
+        </div>
+        <div class="copyright">&copy; 2026 Aceker. All Rights Reserved.</div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
